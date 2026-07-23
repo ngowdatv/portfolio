@@ -1,33 +1,181 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Nesara Gowda | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nesara Gowda | Portfolio</title>
 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(0,0,0,0.3);
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #f472b6;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 50px;
+}
+
+.section h2 {
+    color: #f472b6;
+    margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skills span {
+    background: #38bdf8;
+    padding: 8px 15px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 20px;
+}
+
+/* PROJECTS */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+}
+</style>
+
+</head>
 <body>
 
-<h1>Nesara Gowda TV</h1>
-<p>AI Developer | Data Science Student</p>
+<!-- NAVBAR -->
+<nav>
+    <h2>Nesara</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
 
-<h2>About Me</h2>
-<p>I am a CSE Data Science student passionate about AI and building smart solutions.</p>
+<!-- HERO -->
+<section class="hero">
+    <h1>Nesara Gowda TV</h1>
+    <p>AI Developer | Data Science Student</p>
+    <button class="btn">Hire Me</button>
+</section>
 
-<h2>Skills</h2>
-<ul>
-    <li>Python</li>
-    <li>Machine Learning</li>
-    <li>Pandas, NumPy</li>
-</ul>
+<!-- ABOUT -->
+<section class="section" id="about">
+    <h2>About Me</h2>
+    <p>I am a CSE Data Science student passionate about AI, Machine Learning, and building smart solutions.</p>
+</section>
 
-<h2>Projects</h2>
-<ul>
-    <li>GAN Synthetic Data Generator</li>
-    <li>Sentiment Analysis App</li>
-</ul>
+<!-- SKILLS -->
+<section class="section" id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>Machine Learning</span>
+        <span>Deep Learning</span>
+        <span>Pandas</span>
+        <span>NumPy</span>
+        <span>GitHub</span>
+    </div>
+</section>
 
-<h2>Contact</h2>
-<p>Email: yourmail@gmail.com</p>
+<!-- PROJECTS -->
+<section class="section" id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>GAN Synthetic Data</h3>
+            <p>Generated synthetic images using DCGAN.</p>
+        </div>
+        <div class="card">
+            <h3>Sentiment Analysis</h3>
+            <p>Built NLP model using HuggingFace.</p>
+        </div>
+        <div class="card">
+            <h3>Resume Ranker</h3>
+            <p>AI system to rank resumes.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <h2>Contact</h2>
+    <p>Email: yourmail@gmail.com</p>
+    <p>GitHub: github.com/ngowdatv</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Nesara Gowda</p>
+</footer>
 
 </body>
 </html>
